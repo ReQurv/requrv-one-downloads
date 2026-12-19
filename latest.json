@@ -4,19 +4,19 @@
   "pub_date": "2026-12-19T18:53:34Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/ReQurv/requrv-one-downloads/releases/download/v0.2.3/ReQurv%20One_0.2.3_universal.dmg",
+      "url": "https://github.com/ReQurv/requrv-one-downloads/releases/download/v0.2.3/ReQurv.One_0.2.3_universal.dmg",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUamdwT1EzRnZJVndCaEhHQTIwODhIT1l1Mjl4WmtjSEFtV1dmdVpQLzVZZVhzUGxoWWh1VmtEZGNaYXp1WFU4WVpQUzgzRFpBdldzd2h6MG13bkMzZnJBQ0VPbk5kWWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzA2NDEzCWZpbGU6UmVRdXJ2IE9uZV8wLjIuM191bml2ZXJzYWwuZG1nCjBDZk5kZHpzNkU2c3llSGV2SnUrOFYvRDd0Tk1FQlNIbmF5ekJoaC85eW9paFpQWUdFSHkreEpIcyswSGNyLzNsQmZmbnBydUJBTEFYd09NT3pVSkF3PT0K"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/ReQurv/requrv-one-downloads/releases/download/v0.2.3/ReQurv%20One_0.2.3_universal.dmg",
+      "url": "https://github.com/ReQurv/requrv-one-downloads/releases/download/v0.2.3/ReQurv.One_0.2.3_universal.dmg",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUamdwT1EzRnZJVndCaEhHQTIwODhIT1l1Mjl4WmtjSEFtV1dmdVpQLzVZZVhzUGxoWWh1VmtEZGNaYXp1WFU4WVpQUzgzRFpBdldzd2h6MG13bkMzZnJBQ0VPbk5kWWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzA2NDEzCWZpbGU6UmVRdXJ2IE9uZV8wLjIuM191bml2ZXJzYWwuZG1nCjBDZk5kZHpzNkU2c3llSGV2SnUrOFYvRDd0Tk1FQlNIbmF5ekJoaC85eW9paFpQWUdFSHkreEpIcyswSGNyLzNsQmZmbnBydUJBTEFYd09NT3pVSkF3PT0K"
     },
     "linux-x86_64": {
-      "url": "https://github.com/ReQurv/requrv-one-downloads/releases/download/v0.2.3/ReQurv%20One_0.2.3_amd64.AppImage",
+      "url": "https://github.com/ReQurv/requrv-one-downloads/releases/download/v0.2.3/ReQurv.One_0.2.3_amd64.AppImage",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUamdwT1EzRnZJVjBSUVF6TEJYalJibjVhaEVBUGwzcmFMUnhCZVJMVm9WajFsMml0Y1lHaE55NVFhMk51MkdjL0Fad0tOblluNUJpNzc2bUtBL3FYWUY3RU9xWTlNK2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzA2NDEzCWZpbGU6UmVRdXJ2IE9uZV8wLjIuM19hbWQ2NC5BcHBJbWFnZQpMaTNwOHdTbjMyazVkVnJGQkpUcXVjU1diNFBwZlVuUEQ1TVRMaXFFZnlZSDA4bzc2MTBTUHpGZzdDTUhleGM2V1VETGlDaTl5VC91K0hLaGY3VUxEZz09Cg=="
     },
     "windows-x86_64": {
-      "url": "https://github.com/ReQurv/requrv-one-downloads/releases/download/v0.2.3/ReQurv%20One_0.2.3_x64-setup.exe",
+      "url": "https://github.com/ReQurv/requrv-one-downloads/releases/download/v0.2.3/ReQurv.One_0.2.3_x64-setup.exe",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUamdwT1EzRnZJVjFxQWRuV09nSG56NWdZQkdIWG8xbUQ3KzJvSTZGeEs3MTl5cFRjd0lSVTJFdk1Oa0NGTzRmTjd6UzlibUNxY3VEbWRJeGJYbHhtRGhkMnR1eEtyUWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzA2NDE0CWZpbGU6UmVRdXJ2IE9uZV8wLjIuM194NjQtc2V0dXAuZXhlCm1GMldocnJpZ1dmYS9aOWE4MXkrMVNTaHhSa3dUQnkzL2xGUzNkMHNZS2NWWmtIUGhVb01oT0xhcS9Xd1ZqNTVVMDZWY2psY1FkU21MZTQ3aWtxOEFBPT0K"
     }
   }

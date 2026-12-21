@@ -1,0 +1,23 @@
+{
+  "version": "0.3.0",
+  "notes": "Aggiornamento v0.3.0",
+  "pub_date": "2026-12-21T19:37:04Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/ReQurv/requrv-one-downloads/releases/download/v0.3.0/ReQurv.One.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUamdwT1EzRnZJVjIrUXRvMFB2T1FtcDc3MnlBWjBmYU5HRU52eFBnK0dqTmE4SDZBME1qQ284TjlyV3drcU5RYmFxMGl4R2d3ajJTajZCTEwrbGNESVdwVGE4VjFsdkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODc1NDg1CWZpbGU6UmVRdXJ2IE9uZS5hcHAudGFyLmd6CXZlcnNpb246MC4zLjAKQXdSejFmR2thVTBibEs3aGVEYW94NnQraDZ2YWtlRzc4OTFoTXNRMHFqcS9MVG9MMXhobkRDTHllRnBWL1gxNTUzUmtUcVR4cTZneFNSSUlWSGJMQkE9PQo="
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/ReQurv/requrv-one-downloads/releases/download/v0.3.0/ReQurv.One.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUamdwT1EzRnZJVjIrUXRvMFB2T1FtcDc3MnlBWjBmYU5HRU52eFBnK0dqTmE4SDZBME1qQ284TjlyV3drcU5RYmFxMGl4R2d3ajJTajZCTEwrbGNESVdwVGE4VjFsdkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODc1NDg1CWZpbGU6UmVRdXJ2IE9uZS5hcHAudGFyLmd6CXZlcnNpb246MC4zLjAKQXdSejFmR2thVTBibEs3aGVEYW94NnQraDZ2YWtlRzc4OTFoTXNRMHFqcS9MVG9MMXhobkRDTHllRnBWL1gxNTUzUmtUcVR4cTZneFNSSUlWSGJMQkE9PQo="
+    },
+    "linux-x86_64": {
+      "url": "https://github.com/ReQurv/requrv-one-downloads/releases/download/v0.3.0/ReQurv.One_0.3.0_amd64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUamdwT1EzRnZJVjh4Z3pCRkdKRzE4V1RkTjlZL2VtTHhPR096aC85Um54RHBQTTVzVUE4WFZyKzZtRmU5WDdLVzIrVDY5dWc3VS91d1YzYWs5MlJKNWJ3eHhmTFZNNUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODc2MjU5CWZpbGU6UmVRdXJ2IE9uZV8wLjMuMF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMy4wCkwxV3h1RnR6MXdwTEZXSzFBNTBZVDd3MFpRekRwRzdOdnM4dEFUYUw4Y3hWUjMra09ROWh1Vmd6TUlPME5lY2NoS1NCbE5tUkdaMTEyVCtncWtJRUNnPT0K"
+    },
+    "windows-x86_64": {
+      "url": "https://github.com/ReQurv/requrv-one-downloads/releases/download/v0.3.0/ReQurv.One_0.3.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUamdwT1EzRnZJVnhnVGs1dUh3WThNZjRnSkg0SlZXby94akdaaktPSEY5NEY4WDZJcEhwYU5abElVOEFFR0VkaytYWHVDVHR6VFMyNExYZi9mMERVT0hxckx4VU9GL0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODc2NjkwCWZpbGU6UmVRdXJ2IE9uZV8wLjMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjAKbkcwZWxnUG0ycGgrWVF1QjQ3Yms0YldnbHUzbHFLT0ZHRDdSV3FJZ0dYNEZqY1kxS2FYZm84ZW1hUGVGM3V2eDJqSlVPUkZYOHp5QXo1USs0NzlQQ1E9PQo="
+    }
+  }
+}
